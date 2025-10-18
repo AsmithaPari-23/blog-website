@@ -1,0 +1,36 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+textarea {
+  resize: none;
+}
+
+/* 🌗 Dark Mode Styles */
+.dark-mode {
+  background-color: black;
+  color: black;
+}
+.dark-mode .card {
+  background-color: black;
+  color: white;
+}
+
+.dark-mode .navbar {
+  background-color: black!important;
+}
+
+.dark-mode .btn-outline-light {
+  border-color: white;
+  color: white;
+}
+
